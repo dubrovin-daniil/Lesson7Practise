@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventListener</title>
+    <style>
+        .table-ex1 th, 
+        .table-ex1 td {
+            border: 1px solid black;
+            padding: 12px 24px;
+            text-align: left;
+            font-size: 16px;
+        }
+
+        .display {
+            background-color: white;
+            border: 1px solid #ccc;
+            text-align: right;
+            font-size: 35px;
+        }
+
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+        }
+        .buttons button {
+            font-size: 20px;
+            padding: 15px;
+        }
+        .btn-equal {
+            grid-column: span 2;
+        }
+
+        .menu {
+            background-color: #527da4;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu li {
+            list-style: none;
+            position: relative;
+            padding: 15px 20px;
+            color: white;
+            cursor: pointer;
+        }
+
+        .submenu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #527da4;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .btnScrollTop {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 10px 15px;
+            font-size: 18px;
+            background-color: orange;
+        }
+    </style>
+</head>
+<body>
+    <h2>Ex1</h2>
+    <div class="ex1" style="background-color: beige; padding: 10px; width: fit-content;">
+        <table class="table-ex1" style="border-collapse: collapse;">
+            <thead>
+                <tr>
+                    <th>Firstname</th>
+                    <th>Lastname</th>
+                    <th>Company</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Bill</td>
+                    <td>Gates</td>
+                    <td>Microsoft</td>
+                </tr>
+                <tr>
+                    <td>Timothy</td>
+                    <td>Cook</td>
+                    <td>Apple</td>
+                </tr>
+                <tr>
+                    <td>Larry</td>
+                    <td>Page</td>
+                    <td>Google</td>
+                </tr>
+                <tr>
+                    <td>Mark</td>
+                    <td>Zuckerberg</td>
+                    <td>Facebook</td>
+                </tr>
+            </tbody>
+        </table>
+    </div><br>
+    <h2>Ex2</h2>
+    <div class="ex2" style="background-color: beige; padding: 10px; width: fit-content;">
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Velit aspernatur et ducimus sint iure voluptatibus odit doloremque. Exercitationem nemo nam pariatur debitis omnis, mollitia reiciendis adipisci sunt dolore aut voluptate recusandae architecto minus? Perferendis nobis veritatis commodi omnis totam magni quis exercitationem libero praesentium vitae distinctio explicabo deserunt, quidem id doloremque velit hic sunt eaque inventore similique repellendus laudantium alias atque. Doloribus officiis sed nesciunt unde dolore et est porro dolorem debitis dolores fuga deserunt non iure corporis quaerat maiores quas, ab omnis, impedit assumenda sint sunt eligendi? Autem unde dolorum temporibus quod neque odio dolor eos officia sunt quaerat.</p>
+    </div><br>
+    <h2>Ex3</h2>
+    <div class="ex3" style="background-color: beige; padding: 10px; width: fit-content;">
+        <button style="width: 200px; height: 50px; background-color: cornflowerblue; color: aliceblue;" class="likeBtn">Like 0</button>
+    </div><br>
+    <h2>Ex4</h2>
+    <div class="ex3" style="background-color: beige; padding: 10px; width: fit-content;">
+        <div class="display">0</div>
+        <div class="buttons">
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button>+</button>
+
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button>-</button>
+
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>*</button>
+
+            <button>0</button>
+            <button class="btn-equal">=</button>
+            <button>/</button>
+        </div>
+    </div><br>
+    <h2>Ex5</h2>
+    <div class="ex4" style="background-color: beige; padding: 10px; width: fit-content;">
+        <ul class="menu">
+            <li>Home
+                <ul class="submenu">
+                    <li>Company</li>
+                    <li>Team</li>
+                    <li>Careers</li>
+                    <li>Blog</li>
+                </ul>
+            </li>
+            <li>Categories
+                <ul class="submenu">
+                    <li>Technology</li>
+                    <li>Health</li>
+                    <li>Travel</li>
+                    <li>Food</li>
+                </ul>
+            </li>
+            <li>About
+                <ul class="submenu">
+                    <li>Our Story</li>
+                    <li>Mission</li>
+                    <li>Team</li>
+                    <li>Contact</li>
+                </ul>
+            </li>
+            <li>Contact
+                <ul class="submenu">
+                    <li>Email</li>
+                    <li>Phone</li>
+                    <li>Address</li>
+                    <li>Support</li>
+                </ul>
+            </li>
+        </ul>
+    </div><br>
+    <h2>Ex6</h2>
+    <div class="ex5" style="background-color: beige; padding: 10px; width: fit-content;">
+        <hr>
+        <h2>What is Lorem ipsum?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eligendi excepturi fugit. Laboriosam, illum? Recusandae corporis dolorum consequatur. Repellat tempore eos nisi voluptatibus corporis. Ex debitis aliquid, explicabo tempora assumenda nemo sint esse nobis nisi in sapiente commodi hic nulla cupiditate, ad nihil quisquam eos, at ratione eius expedita reiciendis unde ut? Illo quasi, consequuntur error debitis magnam distinctio minus! Deleniti dolore qui dicta quas minima possimus fugit animi quaerat omnis odit ea rem officia inventore necessitatibus nobis, blanditiis deserunt cumque beatae totam tempore. Animi praesentium sit laudantium eos distinctio dolorem deserunt ipsum temporibus obcaecati odit, sed fugit officiis dicta.</p>
+        <hr>
+        <h2>What is Lorem ipsum?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eligendi excepturi fugit. Laboriosam, illum? Recusandae corporis dolorum consequatur. Repellat tempore eos nisi voluptatibus corporis. Ex debitis aliquid, explicabo tempora assumenda nemo sint esse nobis nisi in sapiente commodi hic nulla cupiditate, ad nihil quisquam eos, at ratione eius expedita reiciendis unde ut? Illo quasi, consequuntur error debitis magnam distinctio minus! Deleniti dolore qui dicta quas minima possimus fugit animi quaerat omnis odit ea rem officia inventore necessitatibus nobis, blanditiis deserunt cumque beatae totam tempore. Animi praesentium sit laudantium eos distinctio dolorem deserunt ipsum temporibus obcaecati odit, sed fugit officiis dicta.</p>
+        <hr>
+        <h2>What is Lorem ipsum?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eligendi excepturi fugit. Laboriosam, illum? Recusandae corporis dolorum consequatur. Repellat tempore eos nisi voluptatibus corporis. Ex debitis aliquid, explicabo tempora assumenda nemo sint esse nobis nisi in sapiente commodi hic nulla cupiditate, ad nihil quisquam eos, at ratione eius expedita reiciendis unde ut? Illo quasi, consequuntur error debitis magnam distinctio minus! Deleniti dolore qui dicta quas minima possimus fugit animi quaerat omnis odit ea rem officia inventore necessitatibus nobis, blanditiis deserunt cumque beatae totam tempore. Animi praesentium sit laudantium eos distinctio dolorem deserunt ipsum temporibus obcaecati odit, sed fugit officiis dicta.</p>
+        <hr>
+        <h2>What is Lorem ipsum?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eligendi excepturi fugit. Laboriosam, illum? Recusandae corporis dolorum consequatur. Repellat tempore eos nisi voluptatibus corporis. Ex debitis aliquid, explicabo tempora assumenda nemo sint esse nobis nisi in sapiente commodi hic nulla cupiditate, ad nihil quisquam eos, at ratione eius expedita reiciendis unde ut? Illo quasi, consequuntur error debitis magnam distinctio minus! Deleniti dolore qui dicta quas minima possimus fugit animi quaerat omnis odit ea rem officia inventore necessitatibus nobis, blanditiis deserunt cumque beatae totam tempore. Animi praesentium sit laudantium eos distinctio dolorem deserunt ipsum temporibus obcaecati odit, sed fugit officiis dicta.</p>
+        <hr>
+        <h2>What is Lorem ipsum?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eligendi excepturi fugit. Laboriosam, illum? Recusandae corporis dolorum consequatur. Repellat tempore eos nisi voluptatibus corporis. Ex debitis aliquid, explicabo tempora assumenda nemo sint esse nobis nisi in sapiente commodi hic nulla cupiditate, ad nihil quisquam eos, at ratione eius expedita reiciendis unde ut? Illo quasi, consequuntur error debitis magnam distinctio minus! Deleniti dolore qui dicta quas minima possimus fugit animi quaerat omnis odit ea rem officia inventore necessitatibus nobis, blanditiis deserunt cumque beatae totam tempore. Animi praesentium sit laudantium eos distinctio dolorem deserunt ipsum temporibus obcaecati odit, sed fugit officiis dicta.</p>
+        <hr>
+        <h2>What is Lorem ipsum?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eligendi excepturi fugit. Laboriosam, illum? Recusandae corporis dolorum consequatur. Repellat tempore eos nisi voluptatibus corporis. Ex debitis aliquid, explicabo tempora assumenda nemo sint esse nobis nisi in sapiente commodi hic nulla cupiditate, ad nihil quisquam eos, at ratione eius expedita reiciendis unde ut? Illo quasi, consequuntur error debitis magnam distinctio minus! Deleniti dolore qui dicta quas minima possimus fugit animi quaerat omnis odit ea rem officia inventore necessitatibus nobis, blanditiis deserunt cumque beatae totam tempore. Animi praesentium sit laudantium eos distinctio dolorem deserunt ipsum temporibus obcaecati odit, sed fugit officiis dicta.</p>
+        <hr>
+        <h2>What is Lorem ipsum?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eligendi excepturi fugit. Laboriosam, illum? Recusandae corporis dolorum consequatur. Repellat tempore eos nisi voluptatibus corporis. Ex debitis aliquid, explicabo tempora assumenda nemo sint esse nobis nisi in sapiente commodi hic nulla cupiditate, ad nihil quisquam eos, at ratione eius expedita reiciendis unde ut? Illo quasi, consequuntur error debitis magnam distinctio minus! Deleniti dolore qui dicta quas minima possimus fugit animi quaerat omnis odit ea rem officia inventore necessitatibus nobis, blanditiis deserunt cumque beatae totam tempore. Animi praesentium sit laudantium eos distinctio dolorem deserunt ipsum temporibus obcaecati odit, sed fugit officiis dicta.</p>
+        <hr>
+        <h2>What is Lorem ipsum?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eligendi excepturi fugit. Laboriosam, illum? Recusandae corporis dolorum consequatur. Repellat tempore eos nisi voluptatibus corporis. Ex debitis aliquid, explicabo tempora assumenda nemo sint esse nobis nisi in sapiente commodi hic nulla cupiditate, ad nihil quisquam eos, at ratione eius expedita reiciendis unde ut? Illo quasi, consequuntur error debitis magnam distinctio minus! Deleniti dolore qui dicta quas minima possimus fugit animi quaerat omnis odit ea rem officia inventore necessitatibus nobis, blanditiis deserunt cumque beatae totam tempore. Animi praesentium sit laudantium eos distinctio dolorem deserunt ipsum temporibus obcaecati odit, sed fugit officiis dicta.</p>
+        <hr>
+        <h2>What is Lorem ipsum?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eligendi excepturi fugit. Laboriosam, illum? Recusandae corporis dolorum consequatur. Repellat tempore eos nisi voluptatibus corporis. Ex debitis aliquid, explicabo tempora assumenda nemo sint esse nobis nisi in sapiente commodi hic nulla cupiditate, ad nihil quisquam eos, at ratione eius expedita reiciendis unde ut? Illo quasi, consequuntur error debitis magnam distinctio minus! Deleniti dolore qui dicta quas minima possimus fugit animi quaerat omnis odit ea rem officia inventore necessitatibus nobis, blanditiis deserunt cumque beatae totam tempore. Animi praesentium sit laudantium eos distinctio dolorem deserunt ipsum temporibus obcaecati odit, sed fugit officiis dicta.</p>
+        <hr>
+        <h2>What is Lorem ipsum?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eligendi excepturi fugit. Laboriosam, illum? Recusandae corporis dolorum consequatur. Repellat tempore eos nisi voluptatibus corporis. Ex debitis aliquid, explicabo tempora assumenda nemo sint esse nobis nisi in sapiente commodi hic nulla cupiditate, ad nihil quisquam eos, at ratione eius expedita reiciendis unde ut? Illo quasi, consequuntur error debitis magnam distinctio minus! Deleniti dolore qui dicta quas minima possimus fugit animi quaerat omnis odit ea rem officia inventore necessitatibus nobis, blanditiis deserunt cumque beatae totam tempore. Animi praesentium sit laudantium eos distinctio dolorem deserunt ipsum temporibus obcaecati odit, sed fugit officiis dicta.</p>
+        <hr>
+        <h2>What is Lorem ipsum?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eligendi excepturi fugit. Laboriosam, illum? Recusandae corporis dolorum consequatur. Repellat tempore eos nisi voluptatibus corporis. Ex debitis aliquid, explicabo tempora assumenda nemo sint esse nobis nisi in sapiente commodi hic nulla cupiditate, ad nihil quisquam eos, at ratione eius expedita reiciendis unde ut? Illo quasi, consequuntur error debitis magnam distinctio minus! Deleniti dolore qui dicta quas minima possimus fugit animi quaerat omnis odit ea rem officia inventore necessitatibus nobis, blanditiis deserunt cumque beatae totam tempore. Animi praesentium sit laudantium eos distinctio dolorem deserunt ipsum temporibus obcaecati odit, sed fugit officiis dicta.</p>
+        <hr>
+        <h2>What is Lorem ipsum?</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus eligendi excepturi fugit. Laboriosam, illum? Recusandae corporis dolorum consequatur. Repellat tempore eos nisi voluptatibus corporis. Ex debitis aliquid, explicabo tempora assumenda nemo sint esse nobis nisi in sapiente commodi hic nulla cupiditate, ad nihil quisquam eos, at ratione eius expedita reiciendis unde ut? Illo quasi, consequuntur error debitis magnam distinctio minus! Deleniti dolore qui dicta quas minima possimus fugit animi quaerat omnis odit ea rem officia inventore necessitatibus nobis, blanditiis deserunt cumque beatae totam tempore. Animi praesentium sit laudantium eos distinctio dolorem deserunt ipsum temporibus obcaecati odit, sed fugit officiis dicta.</p>
+        <hr>
+
+        <button class="btnScrollTop">▲</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
